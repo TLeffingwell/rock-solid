@@ -273,6 +273,10 @@ p {
   margin-top: 1.75rem;
 }
 
+.hero-play[hidden] {
+  display: none;
+}
+
 .btn {
   display: inline-flex;
   align-items: center;
@@ -666,7 +670,8 @@ a:focus-visible {
     scroll-behavior: auto;
   }
 
-  .hero-video {
+  .hero-video,
+  .hero-play {
     display: none;
   }
 }

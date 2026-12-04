@@ -48,7 +48,7 @@
     <section class="hero" aria-labelledby="hero-title">
       <div class="hero-media">
         <img class="hero-still" src="assets/video/poster.jpg" alt="">
-        <video class="hero-video" muted loop playsinline autoplay poster="assets/video/poster.jpg" aria-hidden="true">
+        <video class="hero-video" muted loop playsinline webkit-playsinline autoplay preload="auto" poster="assets/video/poster.jpg" aria-hidden="true" disablepictureinpicture>
           <source src="assets/video/truck.mp4" type="video/mp4">
         </video>
         <div class="hero-scrim"></div>
@@ -61,6 +61,7 @@
         <div class="hero-actions">
           <a class="btn btn-solid" href="mailto:trenton@rocksolidins.com">Request a Quote</a>
           <a class="btn btn-ghost" href="tel:+18303127951">Contact Us</a>
+          <button class="btn btn-ghost hero-play" type="button" hidden>Play video</button>
         </div>
       </div>
     </section>
